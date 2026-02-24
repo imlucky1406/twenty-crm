@@ -133,7 +133,7 @@ describe('CreateCompanyService', () => {
               nameSingular: 'company',
               namePlural: 'companies',
               labelSingular: 'Company',
-              labelPlural: 'Companies',
+              labelPlural: 'Company',
               targetTableName: 'company',
               isCustom: false,
               isRemote: false,

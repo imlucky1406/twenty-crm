@@ -47,7 +47,7 @@ const companyFlatObject = getFlatObjectMetadataMock({
   nameSingular: 'company',
   namePlural: 'companies',
   labelSingular: 'Company',
-  labelPlural: 'Companies',
+  labelPlural: 'Company',
   description: 'A company',
   icon: 'test-company-icon',
   targetTableName: 'DEPRECATED',

@@ -197,7 +197,7 @@ export const STANDARD_FLAT_OBJECT_METADATA_BUILDERS_BY_OBJECT_NAME = {
         nameSingular: 'company',
         namePlural: 'companies',
         labelSingular: 'Company',
-        labelPlural: 'Companies',
+        labelPlural: 'Company',
         description: 'A company',
         icon: 'IconBuildingSkyscraper',
         isSearchable: true,

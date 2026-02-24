@@ -6,7 +6,7 @@ export const COMPANY_FLAT_OBJECT_MOCK = getFlatObjectMetadataMock({
   nameSingular: 'company',
   namePlural: 'companies',
   labelSingular: 'Company',
-  labelPlural: 'Companies',
+  labelPlural: 'Company',
   description: 'A company',
   icon: 'IconBuildingSkyscraper',
   standardOverrides: null,
